@@ -1,0 +1,80 @@
+[
+  {
+    "Name": "english-ukrainian",
+    "SourceLang": "english",
+    "TargetLang": "ukrainian",
+    "Words": [
+      {
+        "Word": "hello",
+        "Translations": [
+          "privit",
+          "vitayu"
+        ]
+      },
+      {
+        "Word": "apple",
+        "Translations": [
+          "yabluko"
+        ]
+      },
+      {
+        "Word": "book",
+        "Translations": [
+          "knyha",
+          "tom"
+        ]
+      },
+      {
+        "Word": "house",
+        "Translations": [
+          "budynok"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "english-german",
+    "SourceLang": "english",
+    "TargetLang": "german",
+    "Words": [
+      {
+        "Word": "hello",
+        "Translations": [
+          "hallo"
+        ]
+      },
+      {
+        "Word": "water",
+        "Translations": [
+          "wasser"
+        ]
+      },
+      {
+        "Word": "cat",
+        "Translations": [
+          "katze"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "german-english",
+    "SourceLang": "german",
+    "TargetLang": "english",
+    "Words": [
+      {
+        "Word": "hallo",
+        "Translations": [
+          "hello",
+          "hi"
+        ]
+      },
+      {
+        "Word": "buch",
+        "Translations": [
+          "book"
+        ]
+      }
+    ]
+  }
+]
